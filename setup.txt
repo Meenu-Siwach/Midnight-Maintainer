@@ -12,3 +12,5 @@
   Add a README with setup steps and
    a .env.example file. Plan first, then build, 
    and keep the SonarQube checks passing."
+2. using /config vortex cmd in tirion  Tirion checks 
+the code it writes with SonarQube and fixes what it finds.
